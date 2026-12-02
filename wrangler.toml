@@ -3,6 +3,10 @@ main = "CFNext-小说混淆版.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
+routes = [
+  { pattern = "cf.mrczijun.top", custom_domain = true }
+]
+
 [vars]
 L = "admin"
 U = "3d366bba-f364-4b11-8d9a-f5196390bd72"
